@@ -1,0 +1,15 @@
+# Secrets & local state — never commit these.
+.env
+*.db
+.llm_cache.json
+holdings.csv
+holdings_archive.csv
+data/pending_unknown.json
+data/bot_offset.json
+# NB: data/isin_map.json IS tracked — it's curated reference data, not state.
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

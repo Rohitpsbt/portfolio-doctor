@@ -1,0 +1,14 @@
+{
+  "INE732I01021": {"symbol": "ANGELONE", "name": "Angel One", "instrument_type": "EQUITY"},
+  "INF666M01MM4": {"symbol": "GROWWCAPM", "name": "Groww Nifty Capital Markets ETF", "instrument_type": "ETF"},
+  "INF666M01OG2": {"symbol": "GROWWPSUBK", "name": "Groww Nifty PSU Bank ETF", "instrument_type": "ETF"},
+  "INE548A01028": {"symbol": "HFCL", "name": "HFCL", "instrument_type": "EQUITY"},
+  "INE008A01015": {"symbol": "IDBI", "name": "IDBI Bank", "instrument_type": "EQUITY"},
+  "INE351F01018": {"symbol": "JPPOWER", "name": "Jaiprakash Power Ventures", "instrument_type": "EQUITY"},
+  "INE519D01015": {"symbol": "LADDERUP", "name": "Ladderup Finance", "instrument_type": "EQUITY"},
+  "INE0LP301011": {"symbol": "PWL", "name": "PhysicsWallah", "instrument_type": "EQUITY"},
+  "INE12UN01015": {"symbol": "SHADOWFAX", "name": "Shadowfax Technologies", "instrument_type": "EQUITY"},
+  "INE849C01026": {"symbol": "SHALPAINTS", "name": "Shalimar Paints", "instrument_type": "EQUITY"},
+  "INE040H01021": {"symbol": "SUZLON", "name": "Suzlon Energy", "instrument_type": "EQUITY"},
+  "INF277KA1984": {"symbol": "TATSILV", "name": "Tata Silver ETF", "instrument_type": "ETF"}
+}

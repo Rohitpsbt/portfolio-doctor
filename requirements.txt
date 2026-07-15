@@ -1,0 +1,11 @@
+# Portfolio Doctor — Milestone 1 (Holdings Doctor). ₹0 stack, no paid APIs.
+yfinance>=0.2.40      # live NSE prices on your machine (RELIANCE.NS etc.)
+feedparser>=6.0.10    # Google News RSS parsing
+certifi>=2024.0       # CA bundle so the news/NSE SSL handshake works on macOS
+requests>=2.31        # NSE corporate-announcements fetch (browser-like session)
+groq>=0.11            # free-tier LLM (llama-3.1-8b-instant). Set GROQ_API_KEY
+pandas>=2.0           # pulled in by yfinance; used for price history handling
+openpyxl>=3.1         # read Groww Stocks_Holdings_Statement_*.xlsx (M1.5 sync)
+
+# sqlite3 + smtplib are in the Python standard library — nothing to install.
+# Telegram delivery uses the Bot API over `requests` — no SDK needed.
