@@ -13,4 +13,8 @@ data/bot_offset.json
 __pycache__/
 *.pyc
 .venv/
+venv/
 .pytest_cache/
+
+# macOS
+.DS_Store
