@@ -1,6 +1,7 @@
 # Secrets & local state — never commit these.
 .env
 *.db
+run.log
 .llm_cache.json
 holdings.csv
 holdings_archive.csv
